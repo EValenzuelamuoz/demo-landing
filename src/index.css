@@ -1,0 +1,74 @@
+:root {
+  --bg-1: #0b1220;
+  --bg-2: #0f1b33;
+  --card: rgba(255, 255, 255, 0.06);
+  --stroke: rgba(255, 255, 255, 0.12);
+}
+
+body {
+  background: radial-gradient(1000px 600px at 20% 10%, #1b3a78 0%, transparent 55%),
+              radial-gradient(900px 600px at 80% 20%, #7a1b5a 0%, transparent 55%),
+              linear-gradient(180deg, var(--bg-1) 0%, var(--bg-2) 100%);
+  color: #eef2ff;
+  min-height: 100vh;
+}
+
+a { text-decoration: none; }
+
+.navbar-blur {
+  backdrop-filter: blur(10px);
+  background: rgba(9, 14, 26, 0.6) !important;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.hero {
+  padding-top: 6.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.hero-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.04) 100%);
+  border: 1px solid var(--stroke);
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: var(--card);
+  border: 1px solid var(--stroke);
+  border-radius: 18px;
+}
+
+.badge-soft {
+  background: rgba(255,255,255,0.10);
+  border: 1px solid var(--stroke);
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  letter-spacing: -0.02em;
+}
+
+.btn-glow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.icon-pill {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--stroke);
+  background: rgba(255,255,255,0.06);
+}
+
+.small-muted {
+  color: rgba(238, 242, 255, 0.75);
+}
+
+.hr-soft {
+  border-color: rgba(255,255,255,0.10);
+}
